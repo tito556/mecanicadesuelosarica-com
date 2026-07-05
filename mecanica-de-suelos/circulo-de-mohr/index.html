@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head><link rel="icon" type="image/png" sizes="96x96" href="/favicon.png"><meta charset="utf-8">
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="👇 Explora los fundamentos de la geotecnia usando el Círculo de Mohr para una comprensión integral de la mecánica de suelos y el análisis de esfuerzos. ️">
+
+    <link rel="stylesheet" href="/css/main.css">
+
+    <title>Análisis en Geotecnia Usando el Círculo de Mohr</title>
+
+    <style>body{background-color:#f5f5f5;font-family:"Roboto",sans-serif;font-weight:350;font-style:normal;margin:0;color:#333;overflow-x:hidden}header{display:flex;align-items:center;justify-content:center;padding:10px;background-color:#d77447}.container-header{display:flex;align-items:center;justify-content:start;max-width:100%;width:70%;overflow-x:hidden}.container-logo{flex-shrink:0}.container-logo img{width:150px;height:auto}.title-h1{flex-grow:1;padding-left:20px;color:white}.title-h1 h1{font-size:2rem;margin:0;word-wrap:break-word}h2{font-size:1.7rem;line-height:1.2;margin-bottom:1rem;text-align:left}p{font-size:1.1rem;line-height:1.6;margin-bottom:1.5rem;text-align:left}.container-video{position:relative;width:100%;max-width:720px;margin:1.2rem auto;aspect-ratio:16/9;overflow:hidden;border-radius:10px}.container-video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}.styl-img{display:flex;justify-content:center;align-items:center;margin-top:40px;margin-bottom:40px}.styl-img img{width:100%;max-width:400px;height:auto}.title-container{align-self:flex-start;width:100%;font-size:1.7em}.category-container{margin:30px 0 50px;display:flex;flex-wrap:wrap;justify-content:center}.category{flex:1 1 31%;margin:30px 10px;display:flex;flex-direction:column}.category a{color:black;text-align:center;background-color:transparent;text-align:center;text-decoration:none}.category a img{width:315px;height:260px;object-fit:cover;object-position:center;border:1px solid #c1bfbf;border-radius:9px;transition:opacity .3s ease-in-out;opacity:1}.category a:hover img{opacity:.6}.category a h2{font-size:1.5rem;margin:10px 0;text-align:center}.container-table{overflow-x:auto;margin-top:20px;margin-bottom:60px}table{width:100%;border-collapse:collapse;margin-top:30px}table,th,td{border:1px solid #ddd}th{background-color:#f2f2f2;color:black;padding:10px}td{text-align:center;padding:8px}tr:nth-child(even){background-color:#f2f2f2}@media(max-width:599px){.category-container{flex-direction:column;align-items:center;margin:0}.category{width:100%;margin:10px 0}.category a img{width:100%;height:auto;aspect-ratio:4 / 3}.category a h2{font-size:1.4rem}}@media(max-width:768px){.container-content{margin:30px 7%}.key-aspects{margin:30px 7%}.container-header{width:100%;flex-direction:column}.title-h1{width:100%;text-align:center;padding-left:0}.title-h1 h1{font-size:calc(1.5em+2vw)}}@media(min-width:769px) and (max-width:1024px){.container-content{margin:30px 7%}.key-aspects{margin:30px 7%}.container-header{width:100%;flex-direction:column}.title-h1{width:100%;text-align:center;padding-left:0}.title-h1 h1{font-size:calc(1.5em+2vw)}}@media(min-width:1025px){.container-content{margin:40px 15%}.photo-grid{grid-template-columns:repeat(3,1fr)}.key-aspects{margin:40px 15%}}</style>
+
+    <link rel="canonical" href="https://mecanicadesuelosarica.com/mecanica-de-suelos/circulo-de-mohr/">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="theme-color" content="#002e63">
+    <link rel="apple-touch-icon" href="/img/favicon.ico">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:title" content="Análisis en Geotecnia Usando el Círculo de Mohr">
+    <meta property="og:description" content="👇 Explora los fundamentos de la geotecnia usando el Círculo de Mohr para una comprensión integral de la mecánica de suelos y el análisis de esfuerzos. ️">
+    <meta property="og:url" content="https://mecanicadesuelosarica.com/mecanica-de-suelos/circulo-de-mohr/">
+    <meta property="og:site_name" content="Pacífico Suelos Arica">
+    <meta property="og:image" content="https://mecanicadesuelosarica.com/img/Estabilidad-Taludes90.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Análisis en Geotecnia Usando el Círculo de Mohr">
+    <meta name="twitter:description" content="👇 Explora los fundamentos de la geotecnia usando el Círculo de Mohr para una comprensión integral de la mecánica de suelos y el análisis de esfuerzos. ️">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://mecanicadesuelosarica.com/"}, {"@type": "ListItem", "position": 2, "name": "Mecanica De Suelos", "item": "https://mecanicadesuelosarica.com/mecanica-de-suelos/"}, {"@type": "ListItem", "position": 3, "name": "Circulo De Mohr", "item": "https://mecanicadesuelosarica.com/mecanica-de-suelos/circulo-de-mohr/"}]}</script>
+<link rel="preload" href="/fonts/roboto-300.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/papers/Soil-Mohr-s-Circle-Analysis.webp/" fetchpriority="high"><style id="selfhost-fonts">@font-face{font-family:'Roboto';font-style:normal;font-weight:300;font-display:swap;src:url('/fonts/roboto-300.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Roboto';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/roboto-700.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Roboto-fallback';src:local('Arial');size-adjust:100%;ascent-override:92%;descent-override:24%;line-gap-override:0%}body{font-family:'Roboto','Roboto-fallback',sans-serif}</style></head>
+
+<body>
+
+    <header>
+
+        <div class="container-header">
+
+            <div class="container-logo">
+
+                <img src="/img/geoassociates.png" alt="GeoAssociates" width="220px" height="100px" loading="lazy" decoding="async">
+
+            </div>
+
+            <div class="title-h1">
+
+                <h1>Análisis en Geotecnia Usando el Círculo de Mohr</h1>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="key-aspects">
+
+        <h2>Concepto y Definición del Círculo de Mohr en Geotecnia</h2> <p>En geotecnia, el Círculo de Mohr es una herramienta esencial para el análisis de esfuerzos dentro de masas de suelo y roca. Esta representación gráfica ayuda a los ingenieros a entender el estado de esfuerzo en cualquier punto dentro de un material, mostrando la relación entre los esfuerzos normales y cortantes. El uso del Círculo de Mohr permite determinar los esfuerzos máximos y mínimos, crucial para evaluar la probabilidad de fallo bajo diversas condiciones de carga. <b>Su aplicación se extiende al diseño de cimientos, muros de contención y taludes, asegurando la seguridad y fiabilidad estructural.</b> El Círculo de Mohr simplifica las interacciones de esfuerzo complejas, convirtiéndolo en un aspecto fundamental del análisis geotécnico.«Uso de los círculos de Mohr para la conexión y estimación de modelos de datos de resistencia de muestras de roca de diferentes tamaños»</a></p>
+
+    </div>
+
+    <div class="container-video mtp-20"> <iframe src="https://www.youtube-nocookie.com/embed/0K_p33ARac0?rel=0" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none" loading="lazy" allowfullscreen></iframe> </div>
+
+    <div class="container-content">
+
+        
+
+        <div class="mtp-20">
+
+            <h2>¿Cómo encontrar la tensión normal en el círculo de Mohr?</h2> <p><b>Para encontrar la tensión normal en el círculo de Mohr, primero traza el estado de tensión en el círculo.</b> El eje x representa la tensión media y el eje y representa la tensión cortante. La tensión normal se puede determinar midiendo la distancia a lo largo del eje x desde el centro del círculo hasta el punto trazado en el círculo. La distancia representa la magnitud de la tensión normal. Nota que las distancias positivas indican una tensión normal tensional (positiva), mientras que las distancias negativas indican una tensión normal compresiva (negativa).«Comportamiento de la arcilla normalmente consolidada observada en ensayos de corte directo no drenados, Géotechnique»</p>
+
+        </div>
+
+        <div class="container-table">
+
+<h2>Parámetros Fundamentales del Círculo de Mohr en Geotecnia - Sinopsis</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Parámetro</th>
+
+<th>Descripción</th>
+
+<th>Rango Típico</th>
+
+<th>Aplicaciones/Escenarios Típicos</th>
+
+<th>Factores que Afectan los Valores</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Esfuerzo Normal</td>
+
+<td>Esfuerzo perpendicular a un plano</td>
+
+<td>5 - 197 kPa</td>
+
+<td>Diseño de cimientos, estabilidad de taludes</td>
+
+<td>Tipo de suelo, profundidad, contenido de agua</td>
+
+</tr>
+
+<tr>
+
+<td>Esfuerzo Cortante</td>
+
+<td>Esfuerzo paralelo a un plano</td>
+
+<td>6 - 85 kPa</td>
+
+<td>Evaluación de la resistencia al corte del suelo, diseño de muros de contención</td>
+
+<td>Cohesión del material, fricción interna</td>
+
+</tr>
+
+<tr>
+
+<td>Esfuerzo Principal</td>
+
+<td>Esfuerzo principal máximo</td>
+
+<td>127 - 280 kPa</td>
+
+<td>Análisis de presión de tierra, túneles</td>
+
+<td>Condiciones geológicas, presión de sobrecarga</td>
+
+</tr>
+
+<tr>
+
+<td>Esfuerzo Principal</td>
+
+<td>Esfuerzo principal mínimo</td>
+
+<td>54 - 136 kPa</td>
+
+<td>Análisis de estructuras subterráneas, excavación</td>
+
+<td>Esfuerzo geostático, anisotropía del suelo</td>
+
+</tr>
+
+<tr>
+
+<td>Ángulo de Rotación</td>
+
+<td>Ángulo en el que ocurren los esfuerzos principales</td>
+
+<td>18 - 84 °</td>
+
+<td>Transformación de esfuerzos, análisis de criterios de falla</td>
+
+<td>Estado de esfuerzos, condiciones de carga</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+        
+
+        <h2>Si deseas aprender más sobre el análisis en geotecnia utilizando el círculo de Mohr, puedes descargar Documentos Técnicos en PDF GRATIS</h2> <div class="category-container">
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/Soil-Mohr-s-Circle-Analysis.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>El círculo de Mohr: una herramienta importante en geotecnia.</h2>
+
+		
+
+	</div>
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/Paradoxes-of-Interactivity-92-109-Nake-Surface.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>Espacio de Mohr y su aplicación a la predicción de la activación de presas.</h2>
+
+		</a>
+
+	</div>
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/Evaluation-of-Mohr-Coulomb-Failure-Criterion-Using-Unconfined-Compr.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>Evaluación del criterio de falla de Mohr-Coulomb utilizando compresión no confinada.</h2>
+
+		</a>
+
+	</div>
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/Fracture-Angle-Analysis-of-Rock-Burst-Faulting-Planes-Based-on-True-Triaxial-Ex.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>Análisis del ángulo de fractura de planos de fallamiento por estallido de roca basado en experimentos triaxiales verdaderos.</h2>
+
+		</a>
+
+	</div>
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/A-short-note-on-the-earth-pressure-and-mobilized-angle-of-internal-friction-in.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>Una breve nota sobre la presión de la tierra y el ángulo movilizado de fricción interna.</h2>
+
+		</a>
+
+	</div>
+
+	<div class="category">
+
+		<a href="https://seo4u-papers.b-cdn.net/papers/THEORETICAL-FOUNDATION-ENGINEERING.pdf" rel="nofollow" target="_blank">
+
+			
+
+			<h2>Ingeniería de fundaciones teóricas.</h2>
+
+		</a>
+
+	</div>
+
+</div>
+
+        <div class="mtp-40">
+
+            <h2>Conclusion</h2> <p><b>En conclusión, el círculo de Mohr es una herramienta valiosa en geotecnia que permite la representación gráfica y análisis</b> de las relaciones entre esfuerzos y deformaciones. Al utilizar este método, los ingenieros pueden obtener valiosos conocimientos sobre el comportamiento de los materiales de suelo y roca, lo que les permite tomar decisiones informadas en el diseño y construcción de proyectos de infraestructura. El círculo de Mohr ayuda a determinar parámetros importantes como la resistencia al corte, los estados de esfuerzos y los criterios de falla, asegurando finalmente la seguridad y estabilidad de las estructuras geotécnicas.«Artículo de investigación sobre criterios de resistencia triaxial en el espacio de esfuerzos de Mohr para rocas intactas»</p>
+
+        </div>
+
+        <div class="styl-img"></div>
+
+        Más sobre: Circulo de Mohr
+
+        <br>
+
+        <br>
+
+        <h2>Preguntas frecuentes</h2>
+
+        <div itemscope itemtype="https://schema.org/FAQPage">
+
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+
+                <h2 itemprop="name">1. ¿Por qué el círculo de Mohr es un círculo?</h2>
+
+                <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+
+                    <div itemprop="text">
+
+                        <p><b>El círculo de Mohr es una representación gráfica</b> de los estados de tensión en un material. Representa la relación entre la tensión normal y la tensión cortante en un plano. El círculo se forma porque los ejes del gráfico representan las tensiones principales, y el centro del círculo representa la tensión media. El círculo ayuda a determinar la tensión cortante máxima y las tensiones principales, además de proporcionar información sobre los criterios de fallo de los materiales.«Transformaciones de esfuerzos y círculo de Mohr de esfuerzos»</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+
+                <h2 itemprop="name">2. ¿Qué representa cada punto en el círculo de Mohr?</h2>
+
+                <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+
+                    <div itemprop="text">
+
+                        <p><b>Cada punto en el círculo de Mohr representa</b> el estado de tensión en una ubicación específica en una masa de suelo o roca. El centro del círculo representa la tensión media, mientras que las distancias desde el centro hasta cada punto representan la magnitud de las tensiones normal y cortante que actúan sobre el elemento de suelo o roca. El ángulo entre la línea que conecta el centro con un punto y el eje horizontal representa la orientación de las tensiones principales y la dirección de la tensión cortante. El círculo de Mohr es una representación gráfica utilizada para analizar y comprender las condiciones de tensión en geotecnia.«Ebscohost 147302337 estudio teórico y numérico de la resistencia al corte del material de hormigón.»</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+
+                <h2 itemprop="name">3. ¿Por qué necesitamos el círculo de Mohr de tensión?</h2>
+
+                <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+
+                    <div itemprop="text">
+
+                        <p><b>El círculo de Mohr de tensión es un método gráfico</b> utilizado en geotecnia para determinar las tensiones principales, las tensiones cortantes máximas y mínimas, y la orientación de los ejes principales. Ayuda a los ingenieros a analizar e interpretar las condiciones de tensión en suelos y rocas, lo cual es crucial para diseñar estructuras seguras y estables. El círculo de Mohr proporciona una representación visual de los estados de tensión, simplificando los cálculos y ayudando a comprender las condiciones de tensión complejas. Es una herramienta efectiva para determinar la estabilidad de taludes, la presión del suelo, la capacidad de carga y los mecanismos de falla en geotecnia.«Aplicación de la construcción del círculo de Mohr a problemas de deformación inhomogénea»</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+
+                <h2 itemprop="name">4. ¿Qué establece la teoría de Mohr?</h2>
+
+                <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+
+                    <div itemprop="text">
+
+                        <p><b>La teoría de Mohr, también conocida como teoría de Mohr-Coulomb</b>, establece que la resistencia al corte de un material se determina por dos parámetros: la cohesión (C) y el ángulo de fricción interna (φ). Según esta teoría, la resistencia al corte de un material se puede calcular usando la fórmula τ = C + σ' tan(φ), donde τ es la tensión de corte, σ' es la tensión normal en el plano de falla, C es la cohesión y φ es el ángulo de fricción interna. Esta teoría es ampliamente utilizada en geotecnia para analizar la estabilidad y la falla de suelos y rocas.«Análisis de estabilidad de una cara de túnel no circular en suelos caracterizados por el criterio de rendimiento de Mohr-Coulomb modificado»</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
